@@ -1,0 +1,20 @@
+{
+  "run_id": 4,
+  "seed": 104,
+  "duration": 40.0,
+  "n_normal_nodes": 5,
+  "attack_windows": [
+    {
+      "start": 8.64,
+      "end": 16.999,
+      "n_attackers": 1
+    },
+    {
+      "start": 23.345,
+      "end": 27.379,
+      "n_attackers": 1
+    }
+  ],
+  "t_start": 1797022031.9789505,
+  "n_events": 15316
+}
